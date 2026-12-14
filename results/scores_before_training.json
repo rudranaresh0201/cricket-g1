@@ -1,0 +1,38 @@
+{
+ "pull": {
+  "hit": 7.03125,
+  "aim": 83.26426696777344,
+  "within30": 0.78125,
+  "elev": -39.14437484741211,
+  "exit": 9.83176326751709,
+  "bat": 2.326500177383423,
+  "body": 8.766489028930664,
+  "hands": 3.2347493171691895,
+  "fell": 7.8125,
+  "passed": false
+ },
+ "straight": {
+  "hit": 0.0,
+  "aim": NaN,
+  "within30": 0.0,
+  "elev": NaN,
+  "exit": NaN,
+  "bat": NaN,
+  "body": 10.390024185180664,
+  "hands": 3.3192954063415527,
+  "fell": 100.0,
+  "passed": false
+ },
+ "cover": {
+  "hit": 0.0,
+  "aim": NaN,
+  "within30": 0.0,
+  "elev": NaN,
+  "exit": NaN,
+  "bat": NaN,
+  "body": 6.446242332458496,
+  "hands": 3.255246877670288,
+  "fell": 100.0,
+  "passed": false
+ }
+}

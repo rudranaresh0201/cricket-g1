@@ -1,0 +1,13 @@
+# motions, weights, videos and body models never go in the repo (SMPL/SMPL-X have their own licence)
+*.npz
+*.npy
+*.pt
+*.pkl
+*.onnx
+*.mp4
+*.zip
+body_models/
+__pycache__/
+.venv/
+kaggle.json
+access_token
